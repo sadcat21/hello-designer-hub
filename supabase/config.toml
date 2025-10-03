@@ -1,0 +1,4 @@
+project_id = "jevzzasfjwrcekqghnic"
+
+[functions.lovable-proxy]
+verify_jwt = false
